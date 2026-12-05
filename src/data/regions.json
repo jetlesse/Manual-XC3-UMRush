@@ -4,7 +4,7 @@
         "starting": true
     },
     "Aetia Region - Full": {
-        "connects_to": ["Fornis Region - Full"],
+        "connects_to": ["Fornis Region - Full", "Heroes' Vault"],
         "starting": true
     },
     "Fornis Region - Full": {
@@ -48,6 +48,9 @@
     "Time Attack": {
         "requires": "|Time Attack|",
         "connects_to": []
+    },
+    "Heroes' Vault": {
+        "requires": "|Heroes' Vault|"
     },
     "Superboss": {
         "requires": "|Accessory Slot:3| and |Gem Slot:3| and |Master Skill Slot:3| and |Master Art Slot| and |Hero in Party| and |Chain Attack| and |Interlink|",

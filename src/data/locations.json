@@ -243,6 +243,7 @@
         },
         {
             "name": "(Lv 43) Night-Stalker Volodya",
+            "region": "Fornis Region - Torus Hollow",
             "requires": "|Progressive Level Cap:6|",
             "category": ["Fornis Region - Torus Hollow"]
         },
@@ -749,217 +750,469 @@
             "name": "(Lv 20) Defenders' Gut-Check",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:2|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "01"
         },
         {
             "name": "(Lv 20) Defenders' Gut-Check (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:2|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "01"
         },
         {
             "name": "(Lv 20) Insecticide",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:2|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "02"
         },
         {
             "name": "(Lv 20) Insecticide (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:2|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "02"
         },
         {
             "name": "(Lv 20) Philharmonic Dust-Up",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:2|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "03"
         },
         {
             "name": "(Lv 20) Philharmonic Dust-Up (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:2|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "03"
         },
         {
             "name": "(Lv 30) Six Angry Beasts",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:4|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "04"
         },
         {
             "name": "(Lv 30) Six Angry Beasts (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:4|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "04"
         },
         {
             "name": "(Lv 40) Vampiric Rush",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:6|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "05"
         },
         {
             "name": "(Lv 40) Vampiric Rush (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:6|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "05"
         },
         {
             "name": "(Lv 40) Black Castle Chosen",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:6|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "06"
         },
         {
             "name": "(Lv 40) Black Castle Chosen (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:6|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "06"
         },
         {
             "name": "(Lv 50) Ocean Day Parade",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:8|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "07"
         },
         {
             "name": "(Lv 50) Ocean Day Parade (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:8|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "07"
         },
         {
             "name": "(Lv 50) Pretty Fierce",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:8|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "08"
         },
         {
             "name": "(Lv 50) Pretty Fierce (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:8|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "08"
         },
         {
             "name": "(Lv 60) Ouroboros Fever",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:10|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "09"
         },
         {
             "name": "(Lv 60) Ouroboros Fever (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:10|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "09"
         },
         {
             "name": "(Lv 60) Ferron x Ferron",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:10|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "10"
         },
         {
             "name": "(Lv 60) Ferron x Ferron (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:10|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "10"
         },
         {
             "name": "(Lv 70) Double Jeopardy",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:12|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "11"
         },
         {
             "name": "(Lv 70) Double Jeopardy (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:12|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "11"
         },
         {
             "name": "(Lv 70) Arts and Crafts",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:12|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "12"
         },
         {
             "name": "(Lv 70) Arts and Crafts (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:12|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "12"
         },
         {
             "name": "(Lv 70) Stage of Destiny",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:12|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "13"
         },
         {
             "name": "(Lv 70) Stage of Destiny (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:12|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "13"
         },
         {
             "name": "(Lv 70) Men! Of! The Sea! IV",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:12| and |Classes - Row 4|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "14"
         },
         {
             "name": "(Lv 70) Men! Of! The Sea! IV (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:12| and |Classes - Row 4|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "14"
         },
         {
             "name": "(Lv 99) N and M",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:18|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "15"
         },
         {
             "name": "(Lv 99) N and M (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:18|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "15"
         },
         {
             "name": "(Lv 99) Primate Triumvirate",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:18|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "16"
         },
         {
             "name": "(Lv 99) Primate Triumvirate (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:18|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "16"
         },
         {
             "name": "(Lv 99) Heroes Frontline",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:18|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "17"
         },
         {
             "name": "(Lv 99) Heroes Frontline (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:18|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "17"
         },
         {
             "name": "(Lv 70) The Two Saviors",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:12|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "18"
         },
         {
             "name": "(Lv 70) The Two Saviors (S-Rank)",
             "region": "Time Attack",
             "requires": "|Progressive Level Cap:12|",
-            "category": ["Time Attack"]
+            "category": ["Time Attack"],
+            "sort-key": "18"
+        },
+        {
+            "name": "Colony 9 Patrol",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "01"
+        },
+        {
+            "name": "Colony 9 Patrol (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "01"
+        },
+        {
+            "name": "Cover the Great Idalla Ravine",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "02"
+        },
+        {
+            "name": "Cover the Great Idalla Ravine (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "02"
+        },
+        {
+            "name": "Spec Op at Kamos Guidepost",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "03"
+        },
+        {
+            "name": "Spec Op at Kamos Guidepost (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "03"
+        },
+        {
+            "name": "Fortify Colony Iota",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "04"
+        },
+        {
+            "name": "Fortify Colony Iota (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "04"
+        },
+        {
+            "name": "Carnage at Tirkin HQ",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "05"
+        },
+        {
+            "name": "Carnage at Tirkin HQ (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "05"
+        },
+        {
+            "name": "Spec Op in Dannagh Desert",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "06"
+        },
+        {
+            "name": "Spec Op in Dannagh Desert (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "06"
+        },
+        {
+            "name": "Mountain Front Breakthrough",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "07"
+        },
+        {
+            "name": "Mountain Front Breakthrough (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "07"
+        },
+        {
+            "name": "Assault on Colony 11",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "08"
+        },
+        {
+            "name": "Assault on Colony 11 (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "08"
+        },
+        {
+            "name": "Spec Op in N'ohm Wetlands",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "09"
+        },
+        {
+            "name": "Spec Op in N'ohm Wetlands (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "09"
+        },
+        {
+            "name": "Hold Colony 11",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "10"
+        },
+        {
+            "name": "Hold Colony 11 (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "10"
+        },
+        {
+            "name": "Guard the Levnis Workyard",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "11"
+        },
+        {
+            "name": "Guard the Levnis Workyard (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "11"
+        },
+        {
+            "name": "Spec Op at Engardo Pass",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "12"
+        },
+        {
+            "name": "Spec Op at Engardo Pass (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "12"
+        },
+        {
+            "name": "Icy Ingress at Gava Junction",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "13"
+        },
+        {
+            "name": "Icy Ingress at Gava Junction (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "13"
+        },
+        {
+            "name": "Risky Ingress at Coolley Lake",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "14"
+        },
+        {
+            "name": "Risky Ingress at Coolley Lake (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "14"
+        },
+        {
+            "name": "Skirmish on Everblight Plain",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "15"
+        },
+        {
+            "name": "Skirmish on Everblight Plain (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "15"
+        },
+        {
+            "name": "Silvercoat at Everblight",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "16"
+        },
+        {
+            "name": "Silvercoat at Everblight (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "16"
+        },
+        {
+            "name": "Smoldering at Everblight",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "17"
+        },
+        {
+            "name": "Smoldering at Everblight (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "17"
+        },
+        {
+            "name": "Zero Hour at Dannagh Desert",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "18"
+        },
+        {
+            "name": "Zero Hour at Dannagh Desert (S-Rank)",
+            "region": "Heroes' Vault",
+            "category": ["Heroes' Vault"],
+            "sort-key": "18"
         },
         {
             "name": "Boss Level 10+",

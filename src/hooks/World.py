@@ -54,7 +54,8 @@ def get_region_exclusions(multiworld: MultiWorld, player: int):
     # removing a region removes all locations
 
     region_exclusion_options = {
-        "exclude_time_attack": {"name": "Time Attack", "count": 36}, # first so excluding DLC is always possible
+        "exclude_time_attack": {"name": "Time Attack", "count": 36 }, # first so excluding DLC is always possible
+        "exclude_heroes_vault": {"name": "Heroes' Vault", "count": 36 }, # first so excluding SW2 is always possible
         "exclude_fornis_region_full": { "name": "Fornis Region - Full", "count": 25 },
         "exclude_fornis_region_torus_hollow": { "name": "Fornis Region - Torus Hollow", "count": 1 },
         "exclude_pentelas_region_full": { "name": "Pentelas Region - Full", "count": 16 },
@@ -69,19 +70,8 @@ def get_region_exclusions(multiworld: MultiWorld, player: int):
     }
 
     # how many filler items can be removed by excluding regions
-    # the current max number of filler items is 94, this will leave a gap for flexibility in item placement during generation
-    filler_buffer = 60
-
-    # Take options to exclude regions and remove all the locations in that region
-    # region_exclusion_options = {
-    #     "exclude_fornis_region_torus_hollow": "Fornis Region - Torus Hollow",
-    #     "exclude_keves_castle_region_syra_hovering_reefs": "Keves Castle Region - Syra Hovering Reefs",
-    #     "exclude_keves_castle_region_castle": "Keves Castle Region - Castle",
-    #     "exclude_swordmarch_great_sword": "Swordmarch - Great Sword",
-    #     "exclude_aetia_region_upper": "Aetia Region - Upper",
-    #     "exclude_aetia_elgares_depths": "Aetia Region - Elgares Depths",
-    #     "exclude_pentelas_region_low_maktha_wildwood": "Pentelas Region - Low Maktha Wildwood",
-    # }
+    # this will leave a gap for flexibility in item placement during generation
+    filler_buffer = 115
 
     for region_option, region_data in region_exclusion_options.items():
         # can remove if the option is enabled and there is filler buffer remaining

@@ -5,10 +5,12 @@
 - Defeat a Unique Monster or Time Attack trial at level x * 10 or higher
 - Complete each Time Attack challenge
 - S-rank each Time Attack challenge
+- Complete each Heroes' Vault challenge (excluding Aionios challenges)
+- S-rank each Heroes' Vault challenge
 
 ## Items
 - Progressive Level Cap unlocks
-    - Start at level 10, each Progresssive Level Cap increases level cap by 5
+    - Start at level 10, each Progressive Level Cap increases level cap by 5
 - Equipment
     - Number of gem slots, accessory slots, master arts and master skills
     - Start with 0 each and unlock up to 3
@@ -41,6 +43,7 @@ Either defeat Seraphic Ceratinia (Lv 120 version) or complete "The Four Devas" T
     - All superbosses are always locations
     - A minimum number of locations are required for generation to succeed so if too many locations are set to be excluded then some regions will be included anyway
         - Time Attack requires owning the DLC to play, so it will always be exluded first
+        - Heroes' Vault requires owning the Switch 2 Upgrade to play, so it will also be excluded over other options
 
 ## Notes
 - Start the game by removing the hero from your party, turn Interlink control to Party in the game options, set main party to base classes, remove gem slots, accessory slots, master arts and master skills, set talent art to the original art, set party level to 10

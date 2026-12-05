@@ -123,6 +123,16 @@
             ],
             "default": true,
             "group": "Exclude Regions"
+        },
+        "exclude_heroes_vault": {
+            "type": "Toggle",
+            "description": [
+                "Exlude locations in Heroes' Vault Mode.",
+                "Heroes' Vault requires the Switch 2 Upgrade to be purchased to play, set to true if you don't own the Switch 2 Upgrade.",
+                "This exclusion is prioritized over all others."
+            ],
+            "default": true,
+            "group": "Exclude Regions"
         }
     }
 }
