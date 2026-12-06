@@ -71,7 +71,7 @@ def get_region_exclusions(multiworld: MultiWorld, player: int):
 
     # how many filler items can be removed by excluding regions
     # this will leave a gap for flexibility in item placement during generation
-    filler_buffer = 115
+    filler_buffer = 105
 
     for region_option, region_data in region_exclusion_options.items():
         # can remove if the option is enabled and there is filler buffer remaining

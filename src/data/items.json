@@ -5,48 +5,42 @@
             "name": "Progressive Level Cap",
             "category": ["Level Caps"],
             "classification_count": {
-                "progression": 18,
-                "useful": 5
+                "progression": 23
             }
         },
         {
             "name": "Accessory Slot",
             "category": ["Equipment"],
             "classification_count": {
-                "progression": 3,
-                "useful": 1
+                "progression": 4
             }
         },
         {
             "name": "Gem Slot",
             "category": ["Equipment"],
             "classification_count": {
-                "progression": 3,
-                "useful": 1
+                "progression": 4
             }
         },
         {
             "name": "Master Skill Slot",
             "category": ["Equipment"],
             "classification_count": {
-                "progression": 3,
-                "useful": 1
+                "progression": 4
             }
         },
         {
             "name": "Master Art Slot",
             "category": ["Equipment"],
             "classification_count": {
-                "progression": 3,
-                "useful": 1
+                "progression": 4
             }
         },
         {
             "name": "Hero in Party",
             "category": ["Mechanics"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             },
             "_comment": "Allows player to have hero companion active"
         },
@@ -54,8 +48,7 @@
             "name": "Chain Attack",
             "category": ["Mechanics"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             },
             "_comment": "Enables chain attack mechanic"
         },
@@ -63,8 +56,7 @@
             "name": "Interlink",
             "category": ["Mechanics"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             },
             "_comment": "Enables Interlink mechanic"
         },
@@ -72,8 +64,7 @@
             "name": "Unlimited Sword",
             "category": ["Mechanics"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             },
             "_comment": "Enables Unlimited Sword Talent Art"
         },
@@ -81,104 +72,91 @@
             "name": "Fornis Region - Full",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Fornis Region - Torus Hollow",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Pentelas Region - Full",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Keves Castle Region - Syra Hovering Reefs",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Keves Castle Region - Castle",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Cadensia Region - Full",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Swordmarch - Great Sword",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Aetia Region - Upper",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Aetia Region - Elgares Depths",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Pentelas Region - Low Maktha Wildwood",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Origin - Interior",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Time Attack",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
             "name": "Heroes' Vault",
             "category": ["Regions"],
             "classification_count": {
-                "progression": 1,
-                "useful": 1
+                "progression": 2
             }
         },
         {
